@@ -1,5 +1,5 @@
 /* Service worker do Ementa. Cache completo na instalação; nova versão só assume quando você tocar em "Atualizar". */
-const CACHE = 'ementa-29ec13166ae0'
+const CACHE = 'ementa-0813be3d0061'
 const FILES = ["./","./app.css","./app.js","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon-maskable.png","./manifest.webmanifest"]
 self.addEventListener('install', e => {
   // addAll é atômico: se um arquivo falhar, a instalação inteira falha e a versão atual continua valendo.
